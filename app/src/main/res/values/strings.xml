@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">App Blocker</string>
+    <string name="scan_qr_code">Scan QR Code</string>
+    <string name="status_inactive">Status: INACTIVE</string>
+    <string name="status_active">Status: ACTIVE</string>
+    <string name="blocked_apps">Blocked Apps:</string>
+    <string name="chrome">• Chrome Browser</string>
+    <string name="youtube">• YouTube</string>
+    <string name="accessibility_service_description">This service monitors app launches and blocks specified apps when activated.</string>
+    <string name="enable_accessibility">Enable Accessibility Service</string>
+    <string name="accessibility_required">Accessibility service is required for app blocking to work.</string>
+</resources>
